@@ -14,7 +14,7 @@ BA Computer Science - Devry University
 
 ## Current Project
 Building AI Agents, Vibe Coding and creating my own projects
-- AfterWords
+- AfterWords (Live)
 - JobCollectorAgent (Deprecated)
 - SocialMediaAgent (Hold)
 - PM Autopilot (in progress)
