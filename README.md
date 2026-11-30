@@ -10,14 +10,15 @@ Resilient • Honest • Humor • Curious 💪🏼
 5 Years in Industrial Manufacturing as a Sales Coordinator 
 
 ## Education
-BA Computer Science - Devry University 
+BA Computer Science - Devry University - 2013
 
 ## Current Project
 Building AI Agents, Vibe Coding and creating my own projects
 - AfterWords (Live)
+- Jira Release Automation Pilot (Live) Ask me for a walkthrough! 📹
 - JobCollectorAgent (Deprecated)
 - SocialMediaAgent (Hold)
-- PM Autopilot (in progress)
+- PM Autopilot (in progress) Ask me for a walkthrough! 📹
 - AI Architech Autopilot (To-Do)
 
 ## Just for Fun Projects
